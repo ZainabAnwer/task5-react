@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0eafc; /* optional: soft background */
+  font-family: 'Segoe UI', sans-serif;
+}
+.counter-container {
+  background: linear-gradient(135deg, #5efce8, #736efe);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 400px;
+  margin: 60px auto;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.counter-display {
+  font-size: 60px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.button-group button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #333;
+  transition: all 0.3s ease;
+  min-width: 100px;
+}
+
+.button-group button:hover:enabled {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.button-group button:disabled {
+  background-color: #ccc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* 📱 Responsive for small screens */
+@media (max-width: 480px) {
+  .counter-container {
+    padding: 20px;
+    margin: 30px 16px;
+  }
+
+  .counter-display {
+    font-size: 40px;
+  }
+
+  .button-group button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
